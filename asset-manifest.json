@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Quiz_react/static/css/main.317f3ce7.css",
+    "main.js": "/Quiz_react/static/js/main.a96f7b68.js",
+    "index.html": "/Quiz_react/index.html",
+    "main.317f3ce7.css.map": "/Quiz_react/static/css/main.317f3ce7.css.map",
+    "main.a96f7b68.js.map": "/Quiz_react/static/js/main.a96f7b68.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.317f3ce7.css",
+    "static/js/main.a96f7b68.js"
+  ]
+}
